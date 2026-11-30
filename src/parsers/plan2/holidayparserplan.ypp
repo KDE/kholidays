@@ -140,7 +140,7 @@ eventname : STRING { char *s = $1; driver.setEventName( QString::fromUtf8( s ) )
 ;
 
 categories : CATEGORY { driver.setEventCategory( $1 ); }
-           | categories CATEGORY { driver.setEventCategory( $1 ); }
+           | categories CATEGORY { driver.setEventCategory( $2 ); }
 ;
 
 calendar :           { driver.setEventCalendarType( QLatin1String("gregorian") ); }

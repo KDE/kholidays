@@ -17,6 +17,8 @@
 #include <QString>
 #include <QTest>
 
+#include <algorithm>
+
 QTEST_MAIN(HolidayRegionTest)
 
 void HolidayRegionTest::printMetadata(const KHolidays::HolidayRegion &region)
@@ -164,12 +166,16 @@ void HolidayRegionTest::testIsrael()
     parseRegionCalendarYear(region, 2025);
     region.setCategories({QLatin1String("religious")});
     auto holidays = region.rawHolidays(QDate(2026, 1, 1), QDate(2026, 12, 31));
-    QCOMPARE(holidays.size(), 12);
+    // rawHolidays() returns parse order (by Hebrew year, then file order), not date order
+    std::sort(holidays.begin(), holidays.end());
+    QCOMPARE(holidays.size(), 19);
     QCOMPARE(holidays.first().observedStartDate(), QDate(2026, 2, 2));
     QCOMPARE(holidays.first().name(), QLatin1String("Tu Bishvat (Fifteenth of Shvat)"));
     QCOMPARE(holidays.last().observedStartDate(), QDate(2026, 12, 20));
     QCOMPARE(holidays.last().name(), QLatin1String("Tsom Asarah b-Tevet (Tenth of Tevet Fast)"));
     QVERIFY(holidayListContains(holidays, QLatin1String("Hanukkah (Feast of Rededication)")));
+    // A second category must not be lost: Rosh Hashanah is "public religious"
+    QVERIFY(holidayListContains(holidays, QLatin1String("Rosh Hashanah (New Year)")));
 }
 
 void HolidayRegionTest::testRegions()
