@@ -22,11 +22,11 @@ class HolidayPrivate : public QSharedData
 {
 public:
     QDate mObservedDate;
-    int mDuration;
+    int mDuration = 1;
     QString mName;
     QString mDescription;
     QStringList mCategoryList;
-    Holiday::DayType mDayType;
+    Holiday::DayType mDayType = Holiday::Workday;
 };
 
 }
