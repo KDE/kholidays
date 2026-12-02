@@ -1,13 +1,14 @@
 # Translation of libkholidays5_qt.po into Serbian.
 # Chusslove Illich <caslav.ilic@gmx.net>, 2005, 2009, 2010, 2012, 2014, 2015.
 # Dalibor Djuric <daliborddjuric@gmail.com>, 2009, 2010, 2011.
+# Nemanja Hiršl <nemhirsl@gmail.com>, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: libkholidays5_qt\n"
 "Report-Msgid-Bugs-To: http://bugs.kde.org\n"
 "POT-Creation-Date: 2015-06-13 09:34+0000\n"
-"PO-Revision-Date: 2015-11-29 18:07+0100\n"
-"Last-Translator: Chusslove Illich <caslav.ilic@gmx.net>\n"
+"PO-Revision-Date: 2026-12-01 11:28+0100\n"
+"Last-Translator: Nemanja Hiršl <nemhirsl@gmail.com>\n"
 "Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
 "Language: sr@ijekavian\n"
 "MIME-Version: 1.0\n"
@@ -43,89 +44,59 @@ msgstr "септембарска равнодневница"
 #: declarative/holidayregionsmodel.cpp:89
 msgctxt "HolidayRegionsDeclarativeModel|"
 msgid "Region"
-msgstr ""
+msgstr "регија"
 
 #: declarative/holidayregionsmodel.cpp:91
-#, fuzzy
-#| msgctxt "HolidayRegion|Holiday type"
-#| msgid "Name Days"
 msgctxt "HolidayRegionsDeclarativeModel|"
 msgid "Name"
-msgstr "имендански"
+msgstr "име"
 
 #: declarative/holidayregionsmodel.cpp:93
 msgctxt "HolidayRegionsDeclarativeModel|"
 msgid "Description"
-msgstr ""
+msgstr "опис"
 
 #: holidaycategories.cpp:39
-#, fuzzy
-#| msgctxt "HolidayRegion|Holiday type"
-#| msgid "Public"
 msgctxt "QObject|public holiday type"
 msgid "public"
 msgstr "јавни"
 
 #: holidaycategories.cpp:42
-#, fuzzy
-#| msgctxt "HolidayRegion|Holiday type"
-#| msgid "Civil"
 msgctxt "QObject|civil holiday type"
 msgid "civil"
-msgstr "световни"
+msgstr "свјетовни"
 
 #: holidaycategories.cpp:45
-#, fuzzy
-#| msgctxt "HolidayRegion|Holiday type"
-#| msgid "Religious"
 msgctxt "QObject|religious holiday type"
 msgid "religious"
-msgstr "верски"
+msgstr "вјерски"
 
 #: holidaycategories.cpp:48
-#, fuzzy
-#| msgctxt "HolidayRegion|Holiday type"
-#| msgid "School"
 msgctxt "QObject|school holiday type"
 msgid "school"
 msgstr "школски"
 
 #: holidaycategories.cpp:51
-#, fuzzy
-#| msgctxt "HolidayRegion|Holiday type"
-#| msgid "Government"
 msgctxt "QObject|government holiday type"
 msgid "government"
 msgstr "државни"
 
 #: holidaycategories.cpp:54
-#, fuzzy
-#| msgctxt "HolidayRegion|Holiday type"
-#| msgid "Financial"
 msgctxt "QObject|financial holiday type"
 msgid "financial"
 msgstr "финансијски"
 
 #: holidaycategories.cpp:57
-#, fuzzy
-#| msgctxt "HolidayRegion|Holiday type"
-#| msgid "Cultural"
 msgctxt "QObject|cultural holiday type"
 msgid "cultural"
 msgstr "културни"
 
 #: holidaycategories.cpp:60
-#, fuzzy
-#| msgctxt "HolidayRegion|Holiday type"
-#| msgid "Commemorative"
 msgctxt "QObject|commemorative holiday type"
 msgid "commemorative"
 msgstr "комеморативни"
 
 #: holidaycategories.cpp:63
-#, fuzzy
-#| msgctxt "HolidayRegion|Holiday type"
-#| msgid "Historical"
 msgctxt "QObject|historical holiday type"
 msgid "historical"
 msgstr "историјски"
@@ -133,12 +104,9 @@ msgstr "историјски"
 #: holidaycategories.cpp:66
 msgctxt "QObject|nameday holiday type"
 msgid "nameday"
-msgstr ""
+msgstr "имендански"
 
 #: holidaycategories.cpp:69
-#, fuzzy
-#| msgctxt "HolidayRegion|Holiday type"
-#| msgid "Seasonal"
 msgctxt "QObject|seasonal holiday type"
 msgid "seasonal"
 msgstr "сезонски"
@@ -150,6 +118,9 @@ msgid ""
 "historical event, or to honor people.  Public holidays are always bounded to "
 "a political region at national, regional or local level."
 msgstr ""
+"Јавни празник: нерадан дан на послу или у школи (обично), у знак сјећања на "
+"историјски догађај или у част људи. Јавни празници су увијек везани за "
+"политичку област на државном, регионалном или локалном нивоу."
 
 #: holidaycategories.cpp:82
 msgctxt "QObject|"
@@ -157,6 +128,8 @@ msgid ""
 "Civil Service Holiday: a day-off from work for government workers but not a "
 "day off for private sector workers."
 msgstr ""
+"Празник државне службе: нерадан дан за државне службенике, али не и за "
+"запослене у приватном сектору."
 
 #: holidaycategories.cpp:85
 msgctxt "QObject|"
@@ -167,6 +140,10 @@ msgid ""
 "historical remembrances, etc. Governments often have public holidays for "
 "some religious holidays."
 msgstr ""
+"Вјерски празник: посебан дан у некој религији, невезан за политичку област. "
+"Религије могу имати празнике разних степена посвећености, од оних у које су "
+"рад и школа забрањени, преко дана обавезне молитве, до историјских помена "
+"итд. Државе често имају јавне празнике за неке вјерске празнике."
 
 #: holidaycategories.cpp:91
 msgctxt "QObject|"
@@ -175,6 +152,9 @@ msgid ""
 "extended periods between school terms.  This can vary widely depending on "
 "school level, type, location."
 msgstr ""
+"Школски празник: нерадан дан у школи, било као једнократни јавни празник "
+"било као дужи период између полугодишта. Ово може знатно да варира у "
+"зависности од нивоа, врсте и мјеста школе."
 
 #: holidaycategories.cpp:96
 msgctxt "QObject|"
@@ -182,11 +162,15 @@ msgid ""
 "Government Holiday: a special day recognized by a political region but "
 "without a day-off for workers, students, etc."
 msgstr ""
+"Државни празник: посебан дан који признаје политичка област, али без "
+"нерадног дана за запослене, ученике итд."
 
 #: holidaycategories.cpp:99
 msgctxt "QObject|"
 msgid "Financial Holiday: banks and markets may close on some public holidays"
 msgstr ""
+"Финансијски празник: банке и берзе могу бити затворене током неких јавних "
+"празника"
 
 #: holidaycategories.cpp:102
 msgctxt "QObject|"
@@ -195,6 +179,8 @@ msgid ""
 "to a political region. A day where people celebrate in some fashion. eg. "
 "Halloween, St. Valentines"
 msgstr ""
+"Културни празник: посебан дан у култури, па обично везан за политичку "
+"област. Дан када људи на неки начин славе, нпр. Ноћ вјештица, Дан заљубљених"
 
 #: holidaycategories.cpp:107
 msgctxt "QObject|"
@@ -202,6 +188,8 @@ msgid ""
 "Commemorative Holiday: a special day to remember usually bound to a "
 "political region. Not a day-off from work or school; banks are open, etc."
 msgstr ""
+"Комеморативни празник: посебан дан сјећања, обично везан за политичку "
+"област. Није нерадан дан на послу ни у школи; банке раде итд."
 
 #: holidaycategories.cpp:111
 msgctxt "QObject|"
@@ -209,6 +197,7 @@ msgid ""
 "Historical Holiday: similar to a Commemorative Holiday but historical in "
 "nature."
 msgstr ""
+"Историјски празник: сличан комеморативном празнику, али историјске природе."
 
 #: holidaycategories.cpp:114
 msgctxt "QObject|"
@@ -216,6 +205,8 @@ msgid ""
 "Name Day Holiday: in some political regions each day is assigned a first "
 "name and persons with that name celebrate that day as their \"Name Day\"."
 msgstr ""
+"Имендански празник: у неким политичким областима сваком дану је додијељено "
+"једно лично име и особе тог имена славе тај дан као свој „имендан“."
 
 #: holidaycategories.cpp:119
 msgctxt "QObject|"
@@ -223,6 +214,8 @@ msgid ""
 "Seasonal Days: the day corresponds to a seasonal event like an equinox, "
 "solstice, daylight saving time starts/ends."
 msgstr ""
+"Сезонски дани: дан одговара сезонском догађају, као што су равнодневница, "
+"дугодневница или краткодневница, почетак или крај љетњег рачунања времена."
 
 #: holidayregion.cpp:228
 msgctxt "HolidayRegion|Canadian region"
@@ -230,77 +223,74 @@ msgid "Quebec"
 msgstr "Квебек"
 
 #: holidayregion.cpp:231
-#, fuzzy
-#| msgctxt "HolidayRegion|German region"
-#| msgid "Bavaria"
 msgctxt "HolidayRegion|German region"
 msgid "Germany, Bavaria"
-msgstr "Баварска"
+msgstr "Њемачка, Баварска"
 
 #: holidayregion.cpp:233
 msgctxt "HolidayRegion|German region"
 msgid "Germany, Brandenburg"
-msgstr ""
+msgstr "Њемачка, Бранденбург"
 
 #: holidayregion.cpp:235
 msgctxt "HolidayRegion|German region"
 msgid "Germany, Berlin"
-msgstr ""
+msgstr "Њемачка, Берлин"
 
 #: holidayregion.cpp:237
 msgctxt "HolidayRegion|German region"
 msgid "Germany, Baden-Wuerttemberg"
-msgstr ""
+msgstr "Њемачка, Баден-Виртемберг"
 
 #: holidayregion.cpp:239
 msgctxt "HolidayRegion|German region"
 msgid "Germany, Hesse"
-msgstr ""
+msgstr "Њемачка, Хесе"
 
 #: holidayregion.cpp:241
 msgctxt "HolidayRegion|German region"
 msgid "Germany, Mecklenburg-Hither Pomerania"
-msgstr ""
+msgstr "Њемачка, Мекленбург-Западна Померанија"
 
 #: holidayregion.cpp:243
 msgctxt "HolidayRegion|German region"
 msgid "Germany, Lower Saxony"
-msgstr ""
+msgstr "Њемачка, Доња Саксонија"
 
 #: holidayregion.cpp:245
 msgctxt "HolidayRegion|German region"
 msgid "Germany, North Rhine-Westphalia"
-msgstr ""
+msgstr "Њемачка, Сјеверна Рајна-Вестфалија"
 
 #: holidayregion.cpp:247
 msgctxt "HolidayRegion|German region"
 msgid "Germany, Rhineland-Palatinate"
-msgstr ""
+msgstr "Њемачка, Рајнланд-Палатинат"
 
 #: holidayregion.cpp:249
 msgctxt "HolidayRegion|German region"
 msgid "Germany, Schleswig-Holstein"
-msgstr ""
+msgstr "Њемачка, Шлезвиг-Холштајн"
 
 #: holidayregion.cpp:251
 msgctxt "HolidayRegion|German region"
 msgid "Germany, Saarland"
-msgstr ""
+msgstr "Њемачка, Сарланд"
 
 #: holidayregion.cpp:253
 msgctxt "HolidayRegion|German region"
 msgid "Germany, Saxony"
-msgstr ""
+msgstr "Њемачка, Саксонија"
 
 #: holidayregion.cpp:255
 msgctxt "HolidayRegion|German region"
 msgid "Germany, Saxony-Anhalt"
-msgstr ""
+msgstr "Њемачка, Саксонија-Анхалт"
 
 #: holidayregion.cpp:257
 msgctxt "HolidayRegion|German region"
 msgid "Germany, Thuringia"
-msgstr ""
+msgstr "Њемачка, Турингија"
 
 #: holidayregion.cpp:260
 msgctxt "HolidayRegion|Spanish region"
@@ -390,12 +380,12 @@ msgstr "јавни"
 #: holidayregion.cpp:310
 msgctxt "HolidayRegion|Holiday type"
 msgid "Civil"
-msgstr "световни"
+msgstr "свјетовни"
 
 #: holidayregion.cpp:312
 msgctxt "HolidayRegion|Holiday type"
 msgid "Religious"
-msgstr "верски"
+msgstr "вјерски"
 
 #: holidayregion.cpp:314
 msgctxt "HolidayRegion|Holiday type"
@@ -542,22 +532,22 @@ msgstr "посљедња четврт"
 #: lunarphase.cpp:40
 msgctxt "LunarPhase|"
 msgid "Waxing Crescent"
-msgstr ""
+msgstr "напредујући срп"
 
 #: lunarphase.cpp:42
 msgctxt "LunarPhase|"
 msgid "Waxing Gibbous"
-msgstr ""
+msgstr "напредујући грбав"
 
 #: lunarphase.cpp:44
 msgctxt "LunarPhase|"
 msgid "Waning Gibbous"
-msgstr ""
+msgstr "нестајући грбав"
 
 #: lunarphase.cpp:46
 msgctxt "LunarPhase|"
 msgid "Waning Crescent"
-msgstr ""
+msgstr "нестајући срп"
 
 #: zodiac.cpp:66
 msgctxt "Zodiac|"
