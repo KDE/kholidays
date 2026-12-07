@@ -2,111 +2,111 @@
 # Abdurahmonov Nurali <mavnur@gmail.com>, 2006.
 # Mashrab Kuvatov <kmashrab@uni-bremen.de>, 2006.
 #
+# SPDX-FileCopyrightText: 2026 Mirzobek Idiyev <idiyevmh@gmail.com>
 msgid ""
 msgstr ""
-"Project-Id-Version: libkholidays\n"
-"Report-Msgid-Bugs-To: http://bugs.kde.org\n"
-"POT-Creation-Date: 2015-06-13 09:34+0000\n"
-"PO-Revision-Date: 2006-02-12 00:42+0100\n"
-"Last-Translator: Mashrab Kuvatov <kmashrab@uni-bremen.de>\n"
-"Language-Team: Uzbek <floss-uz-l10n@googlegroups.com>\n"
+"Project-Id-Version: libkholidays6_qt\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-08-13 00:52+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
 "Language: uz\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: KBabel 1.10.2\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "X-Qt-Contexts: true\n"
 
 #: astroseasons.cpp:139
 msgctxt "AstroSeasons|"
 msgid "June Solstice"
-msgstr ""
+msgstr "Iyun quyoş turişi"
 
 #: astroseasons.cpp:141
 msgctxt "AstroSeasons|"
 msgid "December Solstice"
-msgstr ""
+msgstr "Dekabr quyoş turişi"
 
 #: astroseasons.cpp:143
 msgctxt "AstroSeasons|"
 msgid "March Equinox"
-msgstr ""
+msgstr "Mart tengkunligi"
 
 #: astroseasons.cpp:145
 msgctxt "AstroSeasons|"
 msgid "September Equinox"
-msgstr ""
+msgstr "Sentabr tengkunligi"
 
 #: declarative/holidayregionsmodel.cpp:89
 msgctxt "HolidayRegionsDeclarativeModel|"
 msgid "Region"
-msgstr ""
+msgstr "Hudud"
 
 #: declarative/holidayregionsmodel.cpp:91
 msgctxt "HolidayRegionsDeclarativeModel|"
 msgid "Name"
-msgstr ""
+msgstr "Nomi"
 
 #: declarative/holidayregionsmodel.cpp:93
 msgctxt "HolidayRegionsDeclarativeModel|"
 msgid "Description"
-msgstr ""
+msgstr "Tavsif"
 
 #: holidaycategories.cpp:39
 msgctxt "QObject|public holiday type"
 msgid "public"
-msgstr ""
+msgstr "umumiy"
 
 #: holidaycategories.cpp:42
 msgctxt "QObject|civil holiday type"
 msgid "civil"
-msgstr ""
+msgstr "fuqarolik"
 
 #: holidaycategories.cpp:45
 msgctxt "QObject|religious holiday type"
 msgid "religious"
-msgstr ""
+msgstr "diniy"
 
 #: holidaycategories.cpp:48
 msgctxt "QObject|school holiday type"
 msgid "school"
-msgstr ""
+msgstr "maktab"
 
 #: holidaycategories.cpp:51
 msgctxt "QObject|government holiday type"
 msgid "government"
-msgstr ""
+msgstr "davlat"
 
 #: holidaycategories.cpp:54
 msgctxt "QObject|financial holiday type"
 msgid "financial"
-msgstr ""
+msgstr "moliyaviy"
 
 #: holidaycategories.cpp:57
 msgctxt "QObject|cultural holiday type"
 msgid "cultural"
-msgstr ""
+msgstr "madaniy"
 
 #: holidaycategories.cpp:60
 msgctxt "QObject|commemorative holiday type"
 msgid "commemorative"
-msgstr ""
+msgstr "xotira"
 
 #: holidaycategories.cpp:63
 msgctxt "QObject|historical holiday type"
 msgid "historical"
-msgstr ""
+msgstr "tarixiy"
 
 #: holidaycategories.cpp:66
 msgctxt "QObject|nameday holiday type"
 msgid "nameday"
-msgstr ""
+msgstr "ism kuni"
 
 #: holidaycategories.cpp:69
 msgctxt "QObject|seasonal holiday type"
 msgid "seasonal"
-msgstr ""
+msgstr "mavsumiy"
 
 #: holidaycategories.cpp:77
 msgctxt "QObject|"
@@ -115,6 +115,9 @@ msgid ""
 "historical event, or to honor people.  Public holidays are always bounded to "
 "a political region at national, regional or local level."
 msgstr ""
+"Davlat bayrami: tarixiy voqeani xotirlaş yoki odamlarni şaraflaş uçun "
+"(odatda) işdan yoki öqişdan dam oliş kuni.  Davlat bayramlari har doim "
+"milliy, mintaqaviy yoki mahalliy darajadagi siyosiy hududga boğliq böladi."
 
 #: holidaycategories.cpp:82
 msgctxt "QObject|"
@@ -122,6 +125,8 @@ msgid ""
 "Civil Service Holiday: a day-off from work for government workers but not a "
 "day off for private sector workers."
 msgstr ""
+"Davlat xizmati bayrami: davlat xizmatçilari uçun dam oliş kuni, lekin "
+"xususiy sektor xodimlari uçun dam oliş kuni emas."
 
 #: holidaycategories.cpp:85
 msgctxt "QObject|"
@@ -132,6 +137,10 @@ msgid ""
 "historical remembrances, etc. Governments often have public holidays for "
 "some religious holidays."
 msgstr ""
+"Diniy bayram: dindagi maxsus kun bölib, heç qanday siyosiy hududga boğliq "
+"emas. Dinlarda iş/öqiş taqiqlangan kunlardan tortib, majburiy ibodat "
+"kunlari, tarixiy xotiralar va boşqalargaça bölgan bayramlar bölişi mumkin. "
+"Hukumatlar köpinça baʼzi diniy bayramlar uçun davlat bayramlarini belgilaydi."
 
 #: holidaycategories.cpp:91
 msgctxt "QObject|"
@@ -140,6 +149,9 @@ msgid ""
 "extended periods between school terms.  This can vary widely depending on "
 "school level, type, location."
 msgstr ""
+"Maktab taʼtili: bir martalik davlat bayrami yoki öquv çoraklari orasidagi "
+"uzaytirilgan davr sifatida maktabdan dam oliş kuni.  Bu maktab darajasi, "
+"turi va joylaşuviga qarab keskin farq qilişi mumkin."
 
 #: holidaycategories.cpp:96
 msgctxt "QObject|"
@@ -147,11 +159,15 @@ msgid ""
 "Government Holiday: a special day recognized by a political region but "
 "without a day-off for workers, students, etc."
 msgstr ""
+"Hukumat bayrami: siyosiy hudud tomonidan tan olingan, lekin işçi-xodimlar, "
+"talabalar va boşqalar uçun dam oliş kuni bölmagan maxsus kun."
 
 #: holidaycategories.cpp:99
 msgctxt "QObject|"
 msgid "Financial Holiday: banks and markets may close on some public holidays"
 msgstr ""
+"Moliyaviy bayram: baʼzi davlat bayramlarida banklar va birjalar yopilişi "
+"mumkin"
 
 #: holidaycategories.cpp:102
 msgctxt "QObject|"
@@ -160,6 +176,9 @@ msgid ""
 "to a political region. A day where people celebrate in some fashion. eg. "
 "Halloween, St. Valentines"
 msgstr ""
+"Madaniy bayram: madaniyatdagi maxsus kun va şuning uçun odatda siyosiy "
+"hududga boğliq. Odamlar qandaydir tarzda nişonlaydigan kun. Masalan, "
+"Xellouin, Avliyo Valentin kuni"
 
 #: holidaycategories.cpp:107
 msgctxt "QObject|"
@@ -167,13 +186,15 @@ msgid ""
 "Commemorative Holiday: a special day to remember usually bound to a "
 "political region. Not a day-off from work or school; banks are open, etc."
 msgstr ""
+"Xotira kuni: odatda siyosiy hududga boğliq bölgan xotirlaş uçun maxsus kun. "
+"Işdan yoki öqişdan dam oliş kuni emas; banklar oçiq böladi va h.k."
 
 #: holidaycategories.cpp:111
 msgctxt "QObject|"
 msgid ""
 "Historical Holiday: similar to a Commemorative Holiday but historical in "
 "nature."
-msgstr ""
+msgstr "Tarixiy bayram: Xotira kuniga öxşaş, lekin tarixiy xususiyatga ega."
 
 #: holidaycategories.cpp:114
 msgctxt "QObject|"
@@ -181,6 +202,9 @@ msgid ""
 "Name Day Holiday: in some political regions each day is assigned a first "
 "name and persons with that name celebrate that day as their \"Name Day\"."
 msgstr ""
+"Ism kuni bayrami: baʼzi siyosiy hududlarda har bir kunga bir ism "
+"biriktiriladi va şu ismli şaxslar uşbu kunni öz «Ism kuni» sifatida "
+"nişonlaydi."
 
 #: holidaycategories.cpp:119
 msgctxt "QObject|"
@@ -188,471 +212,457 @@ msgid ""
 "Seasonal Days: the day corresponds to a seasonal event like an equinox, "
 "solstice, daylight saving time starts/ends."
 msgstr ""
+"Mavsumiy kunlar: kun tengkunlik, quyoş turişi, yozgi vaqt boşlanişi/tugaşi "
+"kabi mavsumiy hodisaga töğri keladi."
 
 #: holidayregion.cpp:228
 msgctxt "HolidayRegion|Canadian region"
 msgid "Quebec"
-msgstr ""
+msgstr "Kvebek"
 
 #: holidayregion.cpp:231
 msgctxt "HolidayRegion|German region"
 msgid "Germany, Bavaria"
-msgstr ""
+msgstr "Germaniya, Bavariya"
 
 #: holidayregion.cpp:233
 msgctxt "HolidayRegion|German region"
 msgid "Germany, Brandenburg"
-msgstr ""
+msgstr "Germaniya, Brandenburg"
 
 #: holidayregion.cpp:235
 msgctxt "HolidayRegion|German region"
 msgid "Germany, Berlin"
-msgstr ""
+msgstr "Germaniya, Berlin"
 
 #: holidayregion.cpp:237
 msgctxt "HolidayRegion|German region"
 msgid "Germany, Baden-Wuerttemberg"
-msgstr ""
+msgstr "Germaniya, Baden-Vyurtemberg"
 
 #: holidayregion.cpp:239
 msgctxt "HolidayRegion|German region"
 msgid "Germany, Hesse"
-msgstr ""
+msgstr "Germaniya, Gessen"
 
 #: holidayregion.cpp:241
 msgctxt "HolidayRegion|German region"
 msgid "Germany, Mecklenburg-Hither Pomerania"
-msgstr ""
+msgstr "Germaniya, Meklenburg-Old Pomeraniya"
 
 #: holidayregion.cpp:243
 msgctxt "HolidayRegion|German region"
 msgid "Germany, Lower Saxony"
-msgstr ""
+msgstr "Germaniya, Quyi Saksoniya"
 
 #: holidayregion.cpp:245
 msgctxt "HolidayRegion|German region"
 msgid "Germany, North Rhine-Westphalia"
-msgstr ""
+msgstr "Germaniya, Şimoliy Reyn-Vestfaliya"
 
 #: holidayregion.cpp:247
 msgctxt "HolidayRegion|German region"
 msgid "Germany, Rhineland-Palatinate"
-msgstr ""
+msgstr "Germaniya, Reynland-Pfalts"
 
 #: holidayregion.cpp:249
 msgctxt "HolidayRegion|German region"
 msgid "Germany, Schleswig-Holstein"
-msgstr ""
+msgstr "Germaniya, Şlezvig-Golşteyn"
 
 #: holidayregion.cpp:251
 msgctxt "HolidayRegion|German region"
 msgid "Germany, Saarland"
-msgstr ""
+msgstr "Germaniya, Saarland"
 
 #: holidayregion.cpp:253
 msgctxt "HolidayRegion|German region"
 msgid "Germany, Saxony"
-msgstr ""
+msgstr "Germaniya, Saksoniya"
 
 #: holidayregion.cpp:255
 msgctxt "HolidayRegion|German region"
 msgid "Germany, Saxony-Anhalt"
-msgstr ""
+msgstr "Germaniya, Saksoniya-Anhalt"
 
 #: holidayregion.cpp:257
 msgctxt "HolidayRegion|German region"
 msgid "Germany, Thuringia"
-msgstr ""
+msgstr "Germaniya, Tyuringiya"
 
 #: holidayregion.cpp:260
 msgctxt "HolidayRegion|Spanish region"
 msgid "Catalonia"
-msgstr ""
+msgstr "Kataloniya"
 
 #: holidayregion.cpp:262
 msgctxt "HolidayRegion|UK Region"
 msgid "England and Wales"
-msgstr ""
+msgstr "Angliya va Uels"
 
 #: holidayregion.cpp:264
 msgctxt "HolidayRegion|UK Region"
 msgid "England"
-msgstr ""
+msgstr "Angliya"
 
 #: holidayregion.cpp:266
 msgctxt "HolidayRegion|UK Region"
 msgid "Wales"
-msgstr ""
+msgstr "Uels"
 
 #: holidayregion.cpp:268
 msgctxt "HolidayRegion|UK Region"
 msgid "Scotland"
-msgstr ""
+msgstr "Şotlandiya"
 
 #: holidayregion.cpp:270
-#, fuzzy
-#| msgid "Northern"
 msgctxt "HolidayRegion|UK Region"
 msgid "Northern Ireland"
-msgstr "Shimoliy"
+msgstr "Şimoliy Irlandiya"
 
 #: holidayregion.cpp:272
-#, fuzzy
-#| msgid "Southern"
 msgctxt "HolidayRegion|Italian Region"
 msgid "South Tyrol"
-msgstr "Janubiy"
+msgstr "Janubiy Tirol"
 
 #: holidayregion.cpp:274
 msgctxt "HolidayRegion|"
 msgid "New South Wales"
-msgstr ""
+msgstr "Yangi Janubiy Uels"
 
 #: holidayregion.cpp:276
 msgctxt "HolidayRegion|Australian Region"
 msgid "Queensland"
-msgstr ""
+msgstr "Kvinslend"
 
 #: holidayregion.cpp:278
 msgctxt "HolidayRegion|Australian Region"
 msgid "Victoria"
-msgstr ""
+msgstr "Viktoriya"
 
 #: holidayregion.cpp:280
-#, fuzzy
-#| msgid "Southern"
 msgctxt "HolidayRegion|Australian Region"
 msgid "South Australia"
-msgstr "Janubiy"
+msgstr "Janubiy Avstraliya"
 
 #: holidayregion.cpp:282
-#, fuzzy
-#| msgid "Northern"
 msgctxt "HolidayRegion|Australian Region"
 msgid "Northern Territory"
-msgstr "Shimoliy"
+msgstr "Şimoliy Hudud"
 
 #: holidayregion.cpp:284
 msgctxt "HolidayRegion|Australian Region"
 msgid "Australian Capital Territory"
-msgstr ""
+msgstr "Avstraliya Poytaxt Hududi"
 
 #: holidayregion.cpp:286
 msgctxt "HolidayRegion|Australian Region"
 msgid "Western Australia"
-msgstr ""
+msgstr "Ğarbiy Avstraliya"
 
 #: holidayregion.cpp:288
 msgctxt "HolidayRegion|Australian Region"
 msgid "Tasmania"
-msgstr ""
+msgstr "Tasmaniya"
 
 #: holidayregion.cpp:290
 msgctxt "HolidayRegion|Bosnian and Herzegovinian Region"
 msgid "Republic of Srpska"
-msgstr ""
+msgstr "Serb Respublikasi"
 
 #: holidayregion.cpp:308
 msgctxt "HolidayRegion|Holiday type"
 msgid "Public"
-msgstr ""
+msgstr "Ommaviy"
 
 #: holidayregion.cpp:310
 msgctxt "HolidayRegion|Holiday type"
 msgid "Civil"
-msgstr ""
+msgstr "Fuqarolik"
 
 #: holidayregion.cpp:312
 msgctxt "HolidayRegion|Holiday type"
 msgid "Religious"
-msgstr ""
+msgstr "Diniy"
 
 #: holidayregion.cpp:314
 msgctxt "HolidayRegion|Holiday type"
 msgid "Government"
-msgstr ""
+msgstr "Hukumat"
 
 #: holidayregion.cpp:316
 msgctxt "HolidayRegion|Holiday type"
 msgid "Financial"
-msgstr ""
+msgstr "Moliyaviy"
 
 #: holidayregion.cpp:318
 msgctxt "HolidayRegion|Holiday type"
 msgid "Cultural"
-msgstr ""
+msgstr "Madaniy"
 
 #: holidayregion.cpp:320
 msgctxt "HolidayRegion|Holiday type"
 msgid "Commemorative"
-msgstr ""
+msgstr "Xotira"
 
 #: holidayregion.cpp:322
 msgctxt "HolidayRegion|Holiday type"
 msgid "Historical"
-msgstr ""
+msgstr "Tarixiy"
 
 #: holidayregion.cpp:324
 msgctxt "HolidayRegion|Holiday type"
 msgid "School"
-msgstr ""
+msgstr "Maktab"
 
 #: holidayregion.cpp:326
 msgctxt "HolidayRegion|Holiday type"
 msgid "Seasonal"
-msgstr ""
+msgstr "Mavsumiy"
 
 #: holidayregion.cpp:328
 msgctxt "HolidayRegion|Holiday type"
 msgid "Name Days"
-msgstr ""
+msgstr "Ism kunlari"
 
 #: holidayregion.cpp:330
 msgctxt "HolidayRegion|Holiday type"
 msgid "Personal"
-msgstr ""
+msgstr "Şaxsiy"
 
 #: holidayregion.cpp:332
 msgctxt "HolidayRegion|Holiday type"
 msgid "Christian"
-msgstr ""
+msgstr "Xristian"
 
 #: holidayregion.cpp:334
 msgctxt "HolidayRegion|Holiday type"
 msgid "Anglican"
-msgstr ""
+msgstr "Anglikan"
 
 #: holidayregion.cpp:336
 msgctxt "HolidayRegion|Holiday type"
 msgid "Catholic"
-msgstr ""
+msgstr "Katolik"
 
 #: holidayregion.cpp:338
 msgctxt "HolidayRegion|Holiday type"
 msgid "Protestant"
-msgstr ""
+msgstr "Protestant"
 
 #: holidayregion.cpp:340
 msgctxt "HolidayRegion|Holiday type"
 msgid "Orthodox"
-msgstr ""
+msgstr "Pravoslav"
 
 #: holidayregion.cpp:342
 msgctxt "HolidayRegion|Holiday type"
 msgid "Jewish"
-msgstr ""
+msgstr "Yahudiy"
 
 #: holidayregion.cpp:344
 msgctxt "HolidayRegion|Holiday type"
 msgid "Jewish Orthodox"
-msgstr ""
+msgstr "Ortodoks yahudiy"
 
 #: holidayregion.cpp:346
 msgctxt "HolidayRegion|Holiday type"
 msgid "Jewish Conservative"
-msgstr ""
+msgstr "Konservativ yahudiy"
 
 #: holidayregion.cpp:348
 msgctxt "HolidayRegion|Holiday type"
 msgid "Jewish Reform"
-msgstr ""
+msgstr "Islohotçi yahudiy"
 
 #: holidayregion.cpp:350
 msgctxt "HolidayRegion|Holiday type"
 msgid "Islamic"
-msgstr ""
+msgstr "Islomiy"
 
 #: holidayregion.cpp:352
 msgctxt "HolidayRegion|Holiday type"
 msgid "Islamic Sunni"
-msgstr ""
+msgstr "Sunniy islom"
 
 #: holidayregion.cpp:354
 msgctxt "HolidayRegion|Holiday type"
 msgid "Islamic Shia"
-msgstr ""
+msgstr "Şia islom"
 
 #: holidayregion.cpp:356
 msgctxt "HolidayRegion|Holiday type"
 msgid "Islamic Sufi"
-msgstr ""
+msgstr "Tasavvufiy islom"
 
 #: holidayregion.cpp:362
 #, qt-format
 msgctxt ""
 "HolidayRegion|Holiday file display name, %1 = region name, %2 = holiday type"
 msgid "%1 - %2"
-msgstr ""
+msgstr "%1 - %2"
 
 #: holidayregion.cpp:370
 msgctxt "HolidayRegion|Unknown holiday region"
 msgid "Unknown"
-msgstr ""
+msgstr "Nomaʼlum"
 
 #: lunarphase.cpp:30
-#, fuzzy
-#| msgid "New Moon"
 msgctxt "LunarPhase|"
 msgid "New Moon"
 msgstr "Yangi oy"
 
 #: lunarphase.cpp:32
-#, fuzzy
-#| msgid "Full Moon"
 msgctxt "LunarPhase|"
 msgid "Full Moon"
-msgstr "Toʻliq oy"
+msgstr "Tölin oy"
 
 #: lunarphase.cpp:34
-#, fuzzy
-#| msgid "First Quarter Moon"
 msgctxt "LunarPhase|"
 msgid "First Quarter Moon"
-msgstr "Oyning birinchi choragi"
+msgstr "Birinçi çorak oy"
 
 #: lunarphase.cpp:36
-#, fuzzy
-#| msgid "Last Quarter Moon"
 msgctxt "LunarPhase|"
 msgid "Last Quarter Moon"
-msgstr "Oyning oxirgi choragi"
+msgstr "Oxirgi çorak oy"
 
 #: lunarphase.cpp:40
 msgctxt "LunarPhase|"
 msgid "Waxing Crescent"
-msgstr ""
+msgstr "Ösuvçi yarim oy"
 
 #: lunarphase.cpp:42
 msgctxt "LunarPhase|"
 msgid "Waxing Gibbous"
-msgstr ""
+msgstr "Ösuvçi qavariq oy"
 
 #: lunarphase.cpp:44
 msgctxt "LunarPhase|"
 msgid "Waning Gibbous"
-msgstr ""
+msgstr "Kamayuvçi qavariq oy"
 
 #: lunarphase.cpp:46
 msgctxt "LunarPhase|"
 msgid "Waning Crescent"
-msgstr ""
+msgstr "Kamayuvçi yarim oy"
 
 #: zodiac.cpp:66
 msgctxt "Zodiac|"
 msgid "Aries"
-msgstr ""
+msgstr "Hamal"
 
 #: zodiac.cpp:68
 msgctxt "Zodiac|"
 msgid "Taurus"
-msgstr ""
+msgstr "Savr"
 
 #: zodiac.cpp:70
 msgctxt "Zodiac|"
 msgid "Gemini"
-msgstr ""
+msgstr "Javzo"
 
 #: zodiac.cpp:72
 msgctxt "Zodiac|"
 msgid "Cancer"
-msgstr ""
+msgstr "Saraton"
 
 #: zodiac.cpp:74
 msgctxt "Zodiac|"
 msgid "Leo"
-msgstr ""
+msgstr "Asad"
 
 #: zodiac.cpp:76
 msgctxt "Zodiac|"
 msgid "Virgo"
-msgstr ""
+msgstr "Sunbula"
 
 #: zodiac.cpp:78
 msgctxt "Zodiac|"
 msgid "Libra"
-msgstr ""
+msgstr "Mezon"
 
 #: zodiac.cpp:80
 msgctxt "Zodiac|"
 msgid "Scorpio"
-msgstr ""
+msgstr "Aqrab"
 
 #: zodiac.cpp:82
 msgctxt "Zodiac|"
 msgid "Sagittarius"
-msgstr ""
+msgstr "Qavs"
 
 #: zodiac.cpp:84
 msgctxt "Zodiac|"
 msgid "Capricorn"
-msgstr ""
+msgstr "Jadiy"
 
 #: zodiac.cpp:86
 msgctxt "Zodiac|"
 msgid "Aquarius"
-msgstr ""
+msgstr "Dalv"
 
 #: zodiac.cpp:88
 msgctxt "Zodiac|"
 msgid "Pisces"
-msgstr ""
+msgstr "Hut"
 
 #: zodiac.cpp:258
 msgctxt "HolidayRegion|zodiac symbol for Aries"
 msgid "ram"
-msgstr ""
+msgstr "qöçqor"
 
 #: zodiac.cpp:260
 msgctxt "HolidayRegion|zodiac symbol for Taurus"
 msgid "bull"
-msgstr ""
+msgstr "buqa"
 
 #: zodiac.cpp:262
 msgctxt "HolidayRegion|zodiac symbol for Gemini"
 msgid "twins"
-msgstr ""
+msgstr "egizaklar"
 
 #: zodiac.cpp:264
 msgctxt "HolidayRegion|zodiac symbol for Cancer"
 msgid "crab"
-msgstr ""
+msgstr "qisqiçbaqa"
 
 #: zodiac.cpp:266
 msgctxt "HolidayRegion|zodiac symbol for Leo"
 msgid "lion"
-msgstr ""
+msgstr "arslon"
 
 #: zodiac.cpp:268
 msgctxt "HolidayRegion|zodiac symbol for Virgo"
 msgid "virgin"
-msgstr ""
+msgstr "parizod"
 
 #: zodiac.cpp:270
 msgctxt "HolidayRegion|zodiac symbol for Libra"
 msgid "scales"
-msgstr ""
+msgstr "tarozi"
 
 #: zodiac.cpp:272
 msgctxt "HolidayRegion|zodiac symbol for Scorpion"
 msgid "scorpion"
-msgstr ""
+msgstr "çayan"
 
 #: zodiac.cpp:274
 msgctxt "HolidayRegion|zodiac symbol for Sagittarius"
 msgid "archer"
-msgstr ""
+msgstr "kamonçi"
 
 #: zodiac.cpp:276
 msgctxt "HolidayRegion|zodiac symbol for Capricorn"
 msgid "goat"
-msgstr ""
+msgstr "eçki"
 
 #: zodiac.cpp:278
 msgctxt "HolidayRegion|zodiac symbol for Aquarius"
 msgid "water carrier"
-msgstr ""
+msgstr "suv taşuvçi"
 
 #: zodiac.cpp:280
 msgctxt "HolidayRegion|zodiac symbol for Pices"
 msgid "fish"
-msgstr ""
+msgstr "baliq"
