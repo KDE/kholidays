@@ -16,7 +16,7 @@
 country     "BE"
 language    "fr"
 :name        "optional - defaults to country name"
-:description "Jours fériés et fêtes en Belgique francophone"
+description "Jours fériés et fêtes en Belgique francophone"
 
 :: Public Holidays
 "Jour de l'an"                                    public on january 1
