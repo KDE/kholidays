@@ -125,7 +125,6 @@ set_package_properties(
             "Required to generate the plan2 parser"
 )
 
-set(KHOLIDAYS_LIB_VERSION ${KF_VERSION})
 set(EXCLUDE_DEPRECATED_BEFORE_AND_AT
     0
     CACHE STRING
