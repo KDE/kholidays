@@ -16,11 +16,11 @@ using namespace KHolidays;
 
 struct Sample {
     QDate date;
-    int firstHour;
-    int lastHour;
+    int firstHour = 0;
+    int lastHour = 0;
     QTimeZone timeZone;
-    qreal latitude;
-    qreal longitude;
+    qreal latitude = 0.0;
+    qreal longitude = 0.0;
     QDateTime astronomicalDawn;
     QDateTime nauticalDawn;
     QDateTime civilDawn;
