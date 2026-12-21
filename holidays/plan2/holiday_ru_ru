@@ -6,7 +6,8 @@
 :: Authors:  Andrey Cherepanov <sibskull@mail.ru>
 ::           Alexander Potashev <aspotashev@gmail.com>
 ::
-:: Updated:  2019-07-23
+:: Updated:  2026-12-21
+::           (отдых и переносы выходных дней 2025-2027)
 ::
 :: Sources:  http://www.rg.ru/2006/06/03/voennye-prazdniki-dok.html
 ::           http://www.consultant.ru/document/cons_doc_LAW_171623/
@@ -25,6 +26,9 @@
 ::           http://document.kremlin.ru/page.aspx?1101116 (День российского предпринимательства)
 ::           http://graph.document.kremlin.ru/page.aspx?920431 (День эколога)
 ::           http://publication.pravo.gov.ru/Document/View/0001202305020001 (День молодёжи)
+::           https://www.consultant.ru/document/cons_doc_LAW_487367/ (Перенос выходных дней в 2025 году, ПП РФ N 1335 от 04.10.2024)
+::           https://www.consultant.ru/document/cons_doc_LAW_515170/ (Перенос выходных дней в 2026 году, ПП РФ N 1466 от 24.09.2025)
+::           https://www.consultant.ru/document/cons_doc_LAW_544706/ (Перенос выходных дней в 2027 году, ПП РФ N 1187 от 17.09.2026)
 ::
 
 :: Metadata
@@ -73,6 +77,39 @@ language    "ru"
 "Перенос выходного дня с 27 апреля"             public on ((year == 2024) ? [april 29] : noop)
 "Перенос выходного дня с 2 ноября"              public on ((year == 2024) ? [april 30] : noop)
 "Перенос выходного дня с 28 декабря"            public on ((year == 2024) ? [december 30] : noop)
+
+:: Public Holidays' substitutes in 2025
+:: Постановление Правительства РФ от 04.10.2024 N 1335
+:: 1 ноября 2025 года — рабочая суббота в счёт переноса на 3 ноября;
+:: формат plan2 не позволяет отметить рабочий день, поэтому записи нет.
+"Перенос выходного дня с 4 января"              public on ((year == 2025) ? [may 2] : noop)
+"Перенос выходного дня с 5 января"              public on ((year == 2025) ? [december 31] : noop)
+"Перенос выходного дня с 23 февраля"            public on ((year == 2025) ? [may 8] : noop)
+"Перенос выходного дня с 8 марта"               public on ((year == 2025) ? [june 13] : noop)
+"Перенос выходного дня с 1 ноября"              public on ((year == 2025) ? [november 3] : noop)
+
+:: Public Holidays' substitutes in 2026
+:: Постановление Правительства РФ от 24.09.2025 N 1466
+"Перенос выходного дня с 3 января"              public on ((year == 2026) ? [january 9] : noop)
+"Перенос выходного дня с 4 января"              public on ((year == 2026) ? [december 31] : noop)
+:: 8 марта 2026 года — воскресенье, перенос по ч. 2 ст. 112 ТК РФ
+"Перенос выходного дня с 8 марта"               public on ((year == 2026) ? [march 9] : noop)
+:: 9 мая 2026 года — суббота, перенос по ч. 2 ст. 112 ТК РФ
+"Перенос выходного дня с 9 мая"                 public on ((year == 2026) ? [may 11] : noop)
+
+:: Public Holidays' substitutes in 2027
+:: Постановление Правительства РФ от 17.09.2026 N 1187
+:: 20 февраля 2027 года — рабочая суббота в счёт переноса на 22 февраля;
+:: формат plan2 не позволяет отметить рабочий день, поэтому записи нет.
+"Перенос выходного дня с 2 января"              public on ((year == 2027) ? [november 5] : noop)
+"Перенос выходного дня с 3 января"              public on ((year == 2027) ? [december 31] : noop)
+"Перенос выходного дня с 20 февраля"            public on ((year == 2027) ? [february 22] : noop)
+:: 1 мая 2027 года — суббота, перенос по ч. 2 ст. 112 ТК РФ
+"Перенос выходного дня с 1 мая"                 public on ((year == 2027) ? [may 3] : noop)
+:: 9 мая 2027 года — воскресенье, перенос по ч. 2 ст. 112 ТК РФ
+"Перенос выходного дня с 9 мая"                 public on ((year == 2027) ? [may 10] : noop)
+:: 12 июня 2027 года — суббота, перенос по ч. 2 ст. 112 ТК РФ
+"Перенос выходного дня с 12 июня"               public on ((year == 2027) ? [june 14] : noop)
 
 :: Other (all that did not fit the categories below)
 "День единения народов"                                                 historical on april 2
