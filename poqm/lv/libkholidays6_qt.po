@@ -6,13 +6,14 @@
 # Viesturs Zarins <viesturs.zarins@mii.lu.lv>, 2008.
 # Viesturs Zariņš <viesturs.zarins@mii.lu.lv>, 2009.
 # Maris Nartiss <maris.kde@gmail.com>, 2019, 2024.
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: libkholidays\n"
 "Report-Msgid-Bugs-To: http://bugs.kde.org\n"
 "POT-Creation-Date: 2015-06-13 09:34+0000\n"
-"PO-Revision-Date: 2024-01-29 17:43+0200\n"
-"Last-Translator: Māris Nartišs <maris.kde@gmail.com>\n"
+"PO-Revision-Date: 2026-12-20 12:40+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: \n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -59,89 +60,59 @@ msgid "Description"
 msgstr "Apraksts"
 
 #: holidaycategories.cpp:39
-#, fuzzy
-#| msgctxt "HolidayRegion|Holiday type"
-#| msgid "Public"
 msgctxt "QObject|public holiday type"
 msgid "public"
-msgstr "Publiska"
+msgstr "publiska"
 
 #: holidaycategories.cpp:42
-#, fuzzy
-#| msgctxt "HolidayRegion|Holiday type"
-#| msgid "Civil"
 msgctxt "QObject|civil holiday type"
 msgid "civil"
-msgstr "Reģiona"
+msgstr "civildienesta"
 
 #: holidaycategories.cpp:45
-#, fuzzy
-#| msgctxt "HolidayRegion|Holiday type"
-#| msgid "Religious"
 msgctxt "QObject|religious holiday type"
 msgid "religious"
-msgstr "Reliģiska"
+msgstr "reliģiska"
 
 #: holidaycategories.cpp:48
-#, fuzzy
-#| msgctxt "HolidayRegion|Holiday type"
-#| msgid "School"
 msgctxt "QObject|school holiday type"
 msgid "school"
-msgstr "Skolas"
+msgstr "skolas"
 
 #: holidaycategories.cpp:51
-#, fuzzy
-#| msgctxt "HolidayRegion|Holiday type"
-#| msgid "Government"
 msgctxt "QObject|government holiday type"
 msgid "government"
-msgstr "Valdības"
+msgstr "valdības"
 
 #: holidaycategories.cpp:54
-#, fuzzy
-#| msgctxt "HolidayRegion|Holiday type"
-#| msgid "Financial"
 msgctxt "QObject|financial holiday type"
 msgid "financial"
-msgstr "Finanšu"
+msgstr "finanšu"
 
 #: holidaycategories.cpp:57
-#, fuzzy
-#| msgctxt "HolidayRegion|Holiday type"
-#| msgid "Cultural"
 msgctxt "QObject|cultural holiday type"
 msgid "cultural"
-msgstr "Kultūras"
+msgstr "kultūras"
 
 #: holidaycategories.cpp:60
-#, fuzzy
-#| msgctxt "HolidayRegion|Holiday type"
-#| msgid "Commemorative"
 msgctxt "QObject|commemorative holiday type"
 msgid "commemorative"
-msgstr "Atceres"
+msgstr "atceres"
 
 #: holidaycategories.cpp:63
-#, fuzzy
-#| msgctxt "HolidayRegion|Holiday type"
-#| msgid "Historical"
 msgctxt "QObject|historical holiday type"
 msgid "historical"
-msgstr "Vēsturiska"
+msgstr "vēsturiska"
 
 #: holidaycategories.cpp:66
 msgctxt "QObject|nameday holiday type"
 msgid "nameday"
-msgstr ""
+msgstr "vārda diena"
 
 #: holidaycategories.cpp:69
-#, fuzzy
-#| msgctxt "HolidayRegion|Holiday type"
-#| msgid "Seasonal"
 msgctxt "QObject|seasonal holiday type"
 msgid "seasonal"
-msgstr "Sezonāla"
+msgstr "sezonāla"
 
 #: holidaycategories.cpp:77
 msgctxt "QObject|"
@@ -150,6 +121,9 @@ msgid ""
 "historical event, or to honor people.  Public holidays are always bounded to "
 "a political region at national, regional or local level."
 msgstr ""
+"Publiskie svētki — brīvdiena no darba vai skolas (parasti), lai atzīmētu "
+"vēsturisku notikumu vai godinātu cilvēkus. Publiskie svētki vienmēr ir "
+"saistīti ar politisku reģionu valsts, reģionālā vai vietējā līmenī."
 
 #: holidaycategories.cpp:82
 msgctxt "QObject|"
@@ -157,6 +131,8 @@ msgid ""
 "Civil Service Holiday: a day-off from work for government workers but not a "
 "day off for private sector workers."
 msgstr ""
+"Civildienesta svētki — brīvdiena valsts pārvaldes darbiniekiem, bet ne "
+"privātā sektora darbiniekiem."
 
 #: holidaycategories.cpp:85
 msgctxt "QObject|"
@@ -167,6 +143,11 @@ msgid ""
 "historical remembrances, etc. Governments often have public holidays for "
 "some religious holidays."
 msgstr ""
+"Reliģiskie svētki — īpaša diena kādā reliģijā, kas nav saistīta ar politisku "
+"reģionu. Reliģiju svētki var būt dažādas nozīmības — no dienām, kad darbs/"
+"skola ir aizliegta, līdz obligātām lūgšanu dienām un vēsturiskām atceres "
+"dienām u. c. Valstis bieži dažus reliģiskos svētkus nosaka par publiskiem "
+"svētkiem."
 
 #: holidaycategories.cpp:91
 msgctxt "QObject|"
@@ -175,6 +156,9 @@ msgid ""
 "extended periods between school terms.  This can vary widely depending on "
 "school level, type, location."
 msgstr ""
+"Skolas brīvdienas — brīvdiena no skolas: vai nu vienreizēji publiskie "
+"svētki, vai garāki periodi starp mācību posmiem. Tas var ļoti atšķirties "
+"atkarībā no skolas līmeņa, veida un atrašanās vietas."
 
 #: holidaycategories.cpp:96
 msgctxt "QObject|"
@@ -182,11 +166,14 @@ msgid ""
 "Government Holiday: a special day recognized by a political region but "
 "without a day-off for workers, students, etc."
 msgstr ""
+"Valdības svētki — politiska reģiona atzīta īpaša diena, kas nav brīvdiena "
+"darbiniekiem, skolēniem u. c."
 
 #: holidaycategories.cpp:99
 msgctxt "QObject|"
 msgid "Financial Holiday: banks and markets may close on some public holidays"
 msgstr ""
+"Finanšu svētki — dažos publiskajos svētkos bankas un tirgi var būt slēgti"
 
 #: holidaycategories.cpp:102
 msgctxt "QObject|"
@@ -195,6 +182,9 @@ msgid ""
 "to a political region. A day where people celebrate in some fashion. eg. "
 "Halloween, St. Valentines"
 msgstr ""
+"Kultūras svētki — īpaša diena kultūrā, tāpēc parasti saistīta ar politisku "
+"reģionu. Diena, kad cilvēki to kaut kādā veidā svin, piem., Helovīns, "
+"Valentīndiena"
 
 #: holidaycategories.cpp:107
 msgctxt "QObject|"
@@ -202,13 +192,15 @@ msgid ""
 "Commemorative Holiday: a special day to remember usually bound to a "
 "political region. Not a day-off from work or school; banks are open, etc."
 msgstr ""
+"Atceres diena — īpaša piemiņas diena, parasti saistīta ar politisku reģionu. "
+"Tā nav brīvdiena no darba vai skolas; bankas ir atvērtas u. c."
 
 #: holidaycategories.cpp:111
 msgctxt "QObject|"
 msgid ""
 "Historical Holiday: similar to a Commemorative Holiday but historical in "
 "nature."
-msgstr ""
+msgstr "Vēsturiska diena — līdzīga atceres dienai, bet vēsturiska rakstura."
 
 #: holidaycategories.cpp:114
 msgctxt "QObject|"
@@ -216,6 +208,8 @@ msgid ""
 "Name Day Holiday: in some political regions each day is assigned a first "
 "name and persons with that name celebrate that day as their \"Name Day\"."
 msgstr ""
+"Vārda dienas — dažos politiskajos reģionos katrai dienai ir piešķirti vārdi, "
+"un cilvēki ar šo vārdu to svin kā savu „vārda dienu“."
 
 #: holidaycategories.cpp:119
 msgctxt "QObject|"
@@ -223,6 +217,8 @@ msgid ""
 "Seasonal Days: the day corresponds to a seasonal event like an equinox, "
 "solstice, daylight saving time starts/ends."
 msgstr ""
+"Sezonālas dienas — diena atbilst sezonālam notikumam, piemēram, "
+"ekvinokcijai, saulgriežiem, vasaras laika sākumam/beigām."
 
 #: holidayregion.cpp:228
 msgctxt "HolidayRegion|Canadian region"
@@ -282,7 +278,7 @@ msgstr "Vācija, Šlēsviga-Holšteina"
 #: holidayregion.cpp:251
 msgctxt "HolidayRegion|German region"
 msgid "Germany, Saarland"
-msgstr "Vācija, Zāra"
+msgstr "Vācija, Zārzeme"
 
 #: holidayregion.cpp:253
 msgctxt "HolidayRegion|German region"
@@ -382,17 +378,17 @@ msgstr "Serbu Republika"
 #: holidayregion.cpp:308
 msgctxt "HolidayRegion|Holiday type"
 msgid "Public"
-msgstr "Publiska"
+msgstr "Publiski"
 
 #: holidayregion.cpp:310
 msgctxt "HolidayRegion|Holiday type"
 msgid "Civil"
-msgstr "Reģiona"
+msgstr "Civildienesta"
 
 #: holidayregion.cpp:312
 msgctxt "HolidayRegion|Holiday type"
 msgid "Religious"
-msgstr "Reliģiska"
+msgstr "Reliģiski"
 
 #: holidayregion.cpp:314
 msgctxt "HolidayRegion|Holiday type"
@@ -417,7 +413,7 @@ msgstr "Atceres"
 #: holidayregion.cpp:322
 msgctxt "HolidayRegion|Holiday type"
 msgid "Historical"
-msgstr "Vēsturiska"
+msgstr "Vēsturiski"
 
 #: holidayregion.cpp:324
 msgctxt "HolidayRegion|Holiday type"
@@ -427,7 +423,7 @@ msgstr "Skolas"
 #: holidayregion.cpp:326
 msgctxt "HolidayRegion|Holiday type"
 msgid "Seasonal"
-msgstr "Sezonāla"
+msgstr "Sezonāli"
 
 #: holidayregion.cpp:328
 msgctxt "HolidayRegion|Holiday type"
@@ -437,7 +433,7 @@ msgstr "Vārdadienas"
 #: holidayregion.cpp:330
 msgctxt "HolidayRegion|Holiday type"
 msgid "Personal"
-msgstr "Personīga"
+msgstr "Personīgi"
 
 #: holidayregion.cpp:332
 msgctxt "HolidayRegion|Holiday type"
@@ -502,7 +498,7 @@ msgstr "Šiītu islāma"
 #: holidayregion.cpp:356
 msgctxt "HolidayRegion|Holiday type"
 msgid "Islamic Sufi"
-msgstr "Sūfistu islāms"
+msgstr "Sūfiju islāma"
 
 #: holidayregion.cpp:362
 #, qt-format
@@ -529,12 +525,12 @@ msgstr "Pilnmēness"
 #: lunarphase.cpp:34
 msgctxt "LunarPhase|"
 msgid "First Quarter Moon"
-msgstr "Mēness pirmajā ceturksnī"
+msgstr "Pirmais ceturksnis"
 
 #: lunarphase.cpp:36
 msgctxt "LunarPhase|"
 msgid "Last Quarter Moon"
-msgstr "Mēness pēdējā ceturksnī"
+msgstr "Pēdējais ceturksnis"
 
 #: lunarphase.cpp:40
 msgctxt "LunarPhase|"
@@ -544,12 +540,12 @@ msgstr "Augošs Mēness sirpis"
 #: lunarphase.cpp:42
 msgctxt "LunarPhase|"
 msgid "Waxing Gibbous"
-msgstr "Augošs nepilns Mēness"
+msgstr "Augošs Mēness"
 
 #: lunarphase.cpp:44
 msgctxt "LunarPhase|"
 msgid "Waning Gibbous"
-msgstr "Dilstošs nepilns Mēness"
+msgstr "Dilstošs Mēness"
 
 #: lunarphase.cpp:46
 msgctxt "LunarPhase|"
@@ -614,7 +610,7 @@ msgstr "Ūdensvīrs"
 #: zodiac.cpp:88
 msgctxt "Zodiac|"
 msgid "Pisces"
-msgstr "Zivs"
+msgstr "Zivis"
 
 #: zodiac.cpp:258
 msgctxt "HolidayRegion|zodiac symbol for Aries"
@@ -674,7 +670,7 @@ msgstr "ūdensvīrs"
 #: zodiac.cpp:280
 msgctxt "HolidayRegion|zodiac symbol for Pices"
 msgid "fish"
-msgstr "zivs"
+msgstr "zivis"
 
 #~ msgctxt "NAME OF TRANSLATORS"
 #~ msgid "Your names"
