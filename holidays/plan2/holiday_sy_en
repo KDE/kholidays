@@ -1,0 +1,43 @@
+::
+:: Country:  Syria
+::
+:: Language: English
+::
+:: Author:   Karam Boubou <karamboubou676@gmail.com>
+::
+:: Updated: 2026-12-24
+::
+:: Source: https://en.wikipedia.org/wiki/Public_holidays_in_Syria
+::
+
+:: Metadata
+country     "SY"
+language    "en"
+name        "Syria"
+description "National holiday file for Syria"
+
+:: Public Holidays
+"New Year's Day"                 public on january 1
+"Syrian Revolution Day"          public on march 18
+"Newroz"                         public on march 21
+"Mother's Day"                   public on march 21
+"Independence Day"               public on april 17
+"Gregorian Easter"               public religious on easter
+"Julian Easter"                  public religious on pascha
+"Labor Day"                      public on may 1
+"Liberation Day"                 public on december 8
+"Christmas Day"                  public on december 25
+"Eid al-Fitr"                    public religious on hijri shawwal 1 length 3
+"Eid al-Adha"                    public religious on hijri thualhijjah 10 length 4
+"Mawlid"                         public religious on hijri rabialawal 12
+"Islamic New Year"               public religious on hijri muharram 1
+
+:: Financial
+
+:: Cultural
+
+:: School
+
+:: Daylight Saving
+
+:: Name Days
