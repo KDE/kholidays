@@ -1,11 +1,12 @@
 ::
 :: Country:  Brazil
 ::
-:: Language: Brazilian Portugese
+:: Language: Brazilian Portuguese
 ::
 :: Author:   Juliano F. Ravasi <dev@juliano.info>
+::           Marcus Gama <marcus.gama@kde.org>
 ::
-:: Updated:  2009-12-22
+:: Updated:  2026-12-27
 ::
 :: Source:
 ::
@@ -13,22 +14,27 @@
 :: Metadata
 country     "BR"
 language    "pt_BR"
-:name        "optional - defaults to country name"
-:description "(please add description in source language) National holiday file for Brazil"
+name        "Brasil"
+description "Feriados nacionais e datas comemorativas do Brasil"
 
 :: Public Holidays
 "Confraternização Universal"                                public on january 1
-"Tiradentes"                                                public on april 21
 "Carnaval"                                                  public religious on easter minus 48 days length 2 days
+"Quarta-Feira de Cinzas"                                    public religious on easter minus 46 days
 "Paixão de Cristo"                                          public religious on easter minus 2 days
 "Páscoa"                                                    public religious on easter
 "Corpus Christi"                                            public religious on easter plus 60 days
-"Dia do Trabalho"                                           public on may 1
+"Tiradentes"                                                public on april 21
+"Dia Mundial do Trabalho"                                   public on may 1
 "Independência do Brasil"                                   public on september 7
 "Nossa Senhora Aparecida"                                   public on october 12
+"Dia do Servidor Público Federal"                           public on october 28
 "Finados"                                                   public on november 2
 "Proclamação da República"                                  public on november 15
+"Dia Nacional de Zumbi da Consciência Negra"                public on november 20
+"Véspera do Natal"                                          public religious on december 24
 "Natal"                                                     public religious on december 25
+"Véspera do Ano Novo"                                       public on december 31
 
 :: Religious Holidays
 "Reis Magos"                                                religious on january 6
@@ -39,14 +45,15 @@ language    "pt_BR"
 
 :: Cultural
 "Dia das Mães"                                              cultural on second sunday in may
+"Dia dos Namorados"                                         cultural on june 12
 "Dia dos Pais"                                              cultural on second sunday in august
+"Dia da Criança"                                            cultural on october 12
 
 :: School
 
 :: Daylight Saving
 
 :: Name Days
-
 
 :: To be sorted
 
@@ -67,7 +74,7 @@ language    "pt_BR"
 :"Dia Internacional das Telecomunicações"                   commemorative on may 17
 :"Dia Mundial dos Museus"                                   commemorative on may 18
 :"Dia Internacional das Crianças Vítimas de Agressão"       commemorative on june 4
-:"Dia Mundial do Meio Ambiente"                             commemorative on june 5
+"Dia Mundial do Meio Ambiente"                              commemorative on june 5
 "Dia Internacional do Combate às Drogas"                    commemorative on june 26
 :"Dia Mundial da População"                                 commemorative on july 11
 :"Dia Mundial da Alfabetização"                             commemorative on september 8
@@ -78,7 +85,7 @@ language    "pt_BR"
 "Dia Mundial da Luta contra a AIDS"                         commemorative on december 1
 :"Dia Internacional das Pessoas Portadoras de Deficiência"  commemorative on december 3
 :"Dia Internacional do Voluntário"                          commemorative on december 5
-:"Dia da Declaração dos Direitos do Homem"                  commemorative on december 10
+"Dia da Declaração dos Direitos Humanos"                    commemorative on december 10
 "Reveillon"                                                 commemorative on december 31
 
 
@@ -139,7 +146,6 @@ language    "pt_BR"
 :"Dia do Porteiro"                                          on june 9
 :"Dia da Língua Portuguesa"                                 on june 10
 :"Dia da Marinha Brasileira"                                on june 11
-"Dia dos Namorados"                                         commemorative on june 12
 :"Dia do Paleontólogo"                                      on june 15
 :"Dia do Químico"                                           on june 18
 :"Dia do Migrante"                                          on june 19
@@ -179,7 +185,6 @@ language    "pt_BR"
 :"Dia dos Animais"                                          on october 4
 :"Dia da Promulgação da Atual Constituição Brasileira"      on october 5
 :"Dia da Pessoa Portadora de Deficiência Física"            on october 11
-"Dia da Criança"                                            commemorative on october 12
 :"Dia do Agrônomo"                                          on october 12
 :"Dia do Fisioterapeuta"                                    on october 13
 :"Dia da Pecuária"                                          on october 14
@@ -189,12 +194,10 @@ language    "pt_BR"
 :"Dia da ONU"                                               on october 24
 :"Dia da Democracia"                                        on october 25
 :"Dia do Dentista"                                          on october 25
-:"Dia do Funcionário Público"                               on october 28
 :"Dia do Livro"                                             on october 29
 :"Dia do Comércio"                                          on october 30
 :"Dia do Cinema Brasileiro"                                 on november 5
 :"Dia da Bandeira"                                          on november 19
-"Dia da Consciência Negra"                                  commemorative on november 20
 :"Dia do Teólogo"                                           on november 30
 :"Dia da Reforma Agrária"                                   on november 30
 :"Dia da Astronomia"                                        on december 2
@@ -212,7 +215,6 @@ language    "pt_BR"
 "Golpe Militar, 1964"                                       historical on march 31
 "Chegada do Homem à Lua, 1969"                              historical on june 20
 "Descobrimento da América, 1492"                            historical on october 12
-"Morte de Zumbi dos Palmares, 1695"                         historical on november 20
 
 
 : Feriados e datas comemorativas estaduais
@@ -324,8 +326,8 @@ language    "pt_BR"
 :"Criação da Capitania de Santa Catarina"                   public on august 11
 
 :: São Paulo
-"Aniversário da Cidade de São Paulo"                        civil on january 25
-"Revolução Constitucionalista de 1932"                      public on july 9
+:"Aniversário da Cidade de São Paulo"                       civil on january 25
+:"Revolução Constitucionalista de 1932"                     public on july 9
 
 :: Sergipe
 :"Aniversário de Aracaju"                                   on march 17
