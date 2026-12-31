@@ -15,3 +15,4 @@ Options:
     - -DKHOLIDAYS_DEPRECATED_SINCE(X,Y)=1
     - -DKHOLIDAYS_DEPRECATED_VERSION(X,Y,Z)=
   run-installed-library-check-on: ['@all']
+  enable-ubsan: True
